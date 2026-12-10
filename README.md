@@ -28,7 +28,7 @@ Laravel, PHP, Blade, PHPUnit, SQLite or MySQL
 ## Running it locally
 
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/Louis121710/nwk-silo-demo.git
 cd nwk-silo-demo
 composer install
 copy .env.example .env
